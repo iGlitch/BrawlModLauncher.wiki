@@ -1,4 +1,3 @@
-# Patch Generator
 Define each path in [paths.txt](https://github.com/iGlitch/PMLnch/blob/master/Debug/paths.txt) to each folder
 * **base** - previous build version files
 * **patch** - updated build version files
