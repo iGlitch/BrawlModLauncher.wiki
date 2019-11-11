@@ -4,4 +4,4 @@ Define each path in [paths.txt](https://github.com/iGlitch/PMLnch/blob/master/De
 * **RSBE** - brawl iso
 * **server** - server address to archive folder location
 
-When all paths are defined click run.bat, a command window will open and it will start creating the patch
+When all paths are defined click run.bat, a command window will open and it will start creating a patch
