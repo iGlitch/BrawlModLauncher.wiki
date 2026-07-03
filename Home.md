@@ -10,7 +10,7 @@
 - **Settings**: Comprehensive settings editor including video options, deflicker filter for improved visuals, and forced video modes
 - **Customization**: Easy customization with external images, build names, selection colors, URLs, and autoboot options
 - **NAND Emulation**: Full support for NAND emulation
-- **Wiimfi**: Wiimfi patching enabled by default for online play
+- **Wiimfi**: Wiimfi patching enabled by default for online play for **mods that support it**
 - **480p Fix**: 480p pixel fix applied by default for better video quality
 - **Debug Support**: Debug logging to file for troubleshooting and support
 - **PAL/NTSC Support**: Full PAL and NTSC video mode support
