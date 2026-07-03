@@ -29,21 +29,6 @@ A separate executable that handles, loading, patching, IOS, video, nand, etc
 ### Custom SmashStack
 Hackless exploit that has customizable file path support
 
-## Directory Structure
-
-```
-Launcher/
-├── source/
-│   ├── Audio/          # SFX/BRSTM playback
-│   ├── Graphics/       # UI scenes
-│   ├── IOSLoader/      # System/IOS initialization
-│   ├── Network/        # Updates & WolfSSL
-│   └── Patching/       # XML/7z/xdelta3 logic
-├── textures/           # UI textures
-
-PatchGenerator/         # Windows utility (xdelta3)
-```
-
 ## Building
 
 ```bash
