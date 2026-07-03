@@ -2,7 +2,7 @@ A guide to changing branding and updating the launcher for your mod.
 
 ***
 
-## Basic Setup
+## Mod Folder Path
 
 Edit `sd:/apps/(yourmod)/meta.xml` and add the codes path:
 
