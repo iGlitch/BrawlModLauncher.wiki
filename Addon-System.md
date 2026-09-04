@@ -143,4 +143,4 @@ sd:/projectname/
 
 ***
 
-This system was originally developed for Project M to allow cosmetic and gameplay addons to be distributed and managed easily without requiring users to manually replace files or keep track of what they changed. Unfortunately Addons wear broken from 3.6 onward so they didn't see much use.
+This system was originally developed for Project M to allow cosmetic and gameplay addons to be distributed and managed easily without requiring users to manually replace files or keep track of what they changed. Unfortunately Addons were broken from launcher version 1.12 onward, introduced in PM v3.6, so they didn't see much use. Legacy TE, & Legacy XP usesd launcher version 1.11 to have working addons.
