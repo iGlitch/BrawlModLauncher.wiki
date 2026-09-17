@@ -24,6 +24,8 @@ The launcher searches for any `.7z` file in `sd:/(-codespath:)/launcher/addons` 
   <title>My Cool Mod</title>
   <code>MYMOD47</code>
   <version>1.0</version>
+  <minimumLauncherVersion>2.1</minimumLauncherVersion>
+  <minimumModVersion>3.2</minimumModVersion>
   <files>
     <file source="pf/fighter/kirby/FitKirby.pac" 
           destination="sd:/(-codespath:)/pf/fighter/kirby/FitKirby.pac" 
