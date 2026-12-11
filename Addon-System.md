@@ -35,7 +35,7 @@ The launcher searches for any `.7z` file in `sd:/(-codespath:)/launcher/addons` 
 ```
 
 **Fields explained:**
-- **title**: Display name shown in the launcher UI (256 character max)
+- **title**: Display name shown in the launcher UI (64 character max)
 - **code**: Unique identifier (8 character max) used to track which addon owns which files
 - **version**: Float for version comparison (supports upgrades)
 - **files**: List of files to patch, each with:
