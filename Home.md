@@ -18,7 +18,7 @@
 
 ## Architecture
 
-The project is split into three components:
+The project is split into four components:
 
 ### [Launcher](https://github.com/iGlitch/BrawlModLauncher)
 Handles UI, networking, addons, settings, patch preparation, etc
@@ -26,8 +26,13 @@ Handles UI, networking, addons, settings, patch preparation, etc
 ### [Loader](https://github.com/Kirbeast/BrawlModLoader)
 A separate executable that handles, loading, patching, IOS, video, nand, etc
 
-### Custom SmashStack
-Hackless exploit that has customizable file path support
+### Custom SmashStack exploit
+Custom path to `priavate/wii/app/RSBE/hackless.elf`to remove duplicate `boot.elf` from sd root
+
+### Custom FIX94 v14 forwarder
+`priavate/wii/app/RSBE/hackless.elf` and `apps/yourmod/boot.dol`
+both executables reference txt file name in `priavate/wii/app/RSBE/` for `apps/yourmod/boot.elf` file path. Priiloader uses the `boot.dol` for autoboot. Loading straight to the launcher on boot.
+Homebrew Channel loads elf before dol. Priiloader loads dol before elf. I use that difference as a clean solution for a hidden built in Priiloader forwarder that doesn't require reinstall with every launcher update.
 
 ## Building
 
