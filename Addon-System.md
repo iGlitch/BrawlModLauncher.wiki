@@ -25,7 +25,7 @@ The launcher searches for any `.7z` file in `sd:/(-codespath:)/launcher/addons` 
   <code>MYMOD47</code>
   <version>1.0</version>
   <minimumLauncherVersion>2.1</minimumLauncherVersion>
-  <minimumModVersion>3.2</minimumModVersion>
+  <minimumGameVersion>3.2</minimumGameVersion>
   <files>
     <file source="pf/fighter/kirby/FitKirby.pac" 
           destination="sd:/(-codespath:)/pf/fighter/kirby/FitKirby.pac" 
@@ -47,7 +47,7 @@ The launcher searches for any `.7z` file in `sd:/(-codespath:)/launcher/addons` 
 
 You can create addons manually by editing the `info.xml` file and calculating MD5 hashes for your files. Alternatively, there was an [**Addon XML Generator**](https://www.reddit.com/r/SSBPM/comments/3bw5xw/pm_36_addon_xml_generator_updated/) tool released for PM 3.6 that automated this process with features like drag-and-drop file uploading, auto-complete paths, and built-in MD5 calculation. Note that this tool is quite old and was designed for the original PM launcher—if you use it with BrawlModLauncher, you may need to adjust the folder paths in the generated XML to match your build's structure.
 
-There may be addon generation built into [BrawlInstaller](https://github.com/squidgy617/BrawlInstaller) at a later time.
+There may be addon generation built into [BrawlInstaller](https://github.com/squidgy617/BrawlInstaller) in the future.
 
 ## How Installation Works
 
@@ -87,12 +87,12 @@ If two addons try to modify the same file:
 ## Folder Structure
 
 ```
-sd:/projectname/
+sd:/(-codespath:)/
 ├── launcher/
 │   ├── addons/
 │   │   ├── MyMod.7z              # Addon package
 │   │   ├── backups/              # Original file backups
-│   │   │   └── fit.pac
+│   │   │   └── Fit.pac
 │   │   └── status.xml            # Tracks installed files
 ```
 
