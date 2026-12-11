@@ -47,7 +47,7 @@ RSBJ (NTSC-J): Japanese
 RSBK (NTSC-K): Korean
 
 ### Loader IOS
-The IOS slot used for game loading (248, 249, 250, or 251). Default is 249. Required for USB loading.
+The IOS slot used for game loading (249, 250, or 251). Default is 249. Required for USB loading.
 
 ### USB Port
 Which USB port to use:
